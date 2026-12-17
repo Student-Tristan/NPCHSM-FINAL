@@ -1,0 +1,62 @@
+.container-fluid img {
+    max-width: 30px;
+}
+
+body {
+    /*Color Example*/
+    background-color: #0e1c36;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+nav {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#searchbtn {
+    color: white;
+    border-color: #f5ba22;
+}
+
+#searchbtn:hover {
+    color: black;
+    background-color: #f5ba22;
+}
+
+#submit {
+    color: black;
+    border-color: #0e1c36;
+}
+
+#submit:hover {
+    color: white;
+    background-color: #0e1c36;
+}
+
+main,
+article,
+section {
+    /*Color Example*/
+    background-color: rgb(245 186 34);
+    border-style: solid;
+    border-width: 3px;
+    /*Color Example*/
+    border-color: white;
+    margin: 1%;
+}
+
+.container {
+    max-width: 99%;
+}
+
+img,
+video {
+    width: 100%;
+}
+
+.social {
+    width: 10%;
+}
+
+footer {
+    color: white;
+}
