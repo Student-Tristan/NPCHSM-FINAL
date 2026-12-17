@@ -57,6 +57,14 @@ video {
     width: 10%;
 }
 
+.money {
+    width: 50%;
+}
+
+li {
+    list-style: none;
+}
+
 footer {
     color: white;
 }
